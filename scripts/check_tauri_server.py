@@ -47,7 +47,7 @@ def read_locked_server(cargo_lock: Path) -> Tuple[str, str]:
         source = fields.get("source", "")
         if (
             fields.get("name") == "aw-server"
-            and "ActivityWatch/aw-server-rust" in source
+            and "/aw-server-rust" in source
         ):
             revision = REVISION_RE.search(source)
             if not revision:

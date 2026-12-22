@@ -1,33 +1,35 @@
 [submodule "aw-core"]
 	path = aw-core
-	url = https://github.com/ActivityWatch/aw-core.git
+	url = https://github.com/tomkwa/aw-core.git
 [submodule "aw-client"]
 	path = aw-client
-	url = https://github.com/ActivityWatch/aw-client.git
+	url = https://github.com/tomkwa/aw-client.git
 [submodule "aw-server"]
 	path = aw-server
-	url = https://github.com/ActivityWatch/aw-server.git
+	url = https://github.com/tomkwa/aw-server.git
 [submodule "aw-watcher-afk"]
 	path = aw-watcher-afk
-	url = https://github.com/ActivityWatch/aw-watcher-afk.git
+	url = https://github.com/tomkwa/aw-watcher-afk.git
 [submodule "aw-qt"]
 	path = aw-qt
-	url = https://github.com/ActivityWatch/aw-qt.git
+	url = https://github.com/tomkwa/aw-qt.git
 [submodule "aw-watcher-window"]
 	path = aw-watcher-window
-	url = https://github.com/ActivityWatch/aw-watcher-window.git
+	url = https://github.com/tomkwa/aw-watcher-window.git
 [submodule "aw-server-rust"]
 	path = aw-server-rust
-	url = https://github.com/ActivityWatch/aw-server-rust.git
+	url = https://github.com/tomkwa/aw-server-rust.git
+	branch = own
 [submodule "aw-watcher-input"]
 	path = aw-watcher-input
-	url = https://github.com/ActivityWatch/aw-watcher-input.git
+	url = https://github.com/tomkwa/aw-watcher-input.git
 [submodule "aw-tauri"]
 	path = aw-tauri
-	url = https://github.com/activitywatch/aw-tauri
+	url = https://github.com/tomkwa/aw-tauri
+	branch = own
 [submodule "awatcher"]
 	path = awatcher
-	url = https://github.com/2e3s/awatcher
+	url = https://github.com/tomkwa/awatcher
 [submodule "aw-notify"]
 	path = aw-notify
-	url = https://github.com/ActivityWatch/aw-notify-rs.git
+	url = https://github.com/tomkwa/aw-notify-rs.git

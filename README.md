@@ -145,6 +145,18 @@ For instructions on how to get started, please see the [guide in the documentati
 
 Interested in building from source? [There's a guide for that too](https://docs.activitywatch.net/en/latest/installing-from-source.html).
 
+### Terminal only, and private mode
+
+This fork can run without a tray icon or windows, controlled from the terminal (Linux and macOS).
+It needs `aw-tauri` built from this fork on `PATH`, or its path in `AW_TAURI`:
+
+```sh
+scripts/aw_stealth.py start        # run in the background
+scripts/aw_stealth.py status
+scripts/aw_stealth.py private 30   # log nothing for 30 minutes (0 ends it early)
+scripts/aw_stealth.py stop
+```
+
 ## Is this yet another time tracker?
 
 Yes, but we found that most time trackers lack one or more important features.
