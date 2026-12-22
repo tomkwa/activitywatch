@@ -147,15 +147,8 @@ Interested in building from source? [There's a guide for that too](https://docs.
 
 ### Terminal only, and private mode
 
-This fork can run without a tray icon or windows, controlled from the terminal (Linux and macOS).
-It needs `aw-tauri` built from this fork on `PATH`, or its path in `AW_TAURI`:
-
-```sh
-scripts/aw_stealth.py start        # run in the background
-scripts/aw_stealth.py status
-scripts/aw_stealth.py private 30   # log nothing for 30 minutes (0 ends it early)
-scripts/aw_stealth.py stop
-```
+This fork can run without a tray icon or windows, controlled from the terminal, and can stop logging for a number of minutes.
+See [STEALTH.md](STEALTH.md) (in Polish) for installation and usage.
 
 ## Is this yet another time tracker?
 
